@@ -1,0 +1,188 @@
+{
+  "version": "2.1 (2026-12-12, Amendment 2 after a second audit; seed and model unchanged)",
+  "extract_sha256_verified": true,
+  "extract_warnings": [],
+  "data_route": "saved extract sources/statgov_retail_prices_extract_raw.csv (SHA-256 verified; from the original files retrieved 2026-12-12); live refresh 2026-12-12 not completed (see outputs/statgov_refresh_attempts.csv)",
+  "price_fingerprint": "aca4067cf61de5bd",
+  "rows_raw": 4000,
+  "rows_clean": 4000,
+  "columns_clean": 35,
+  "official_price_observations": 6570,
+  "official_price_observations_main_basket": 1980,
+  "official_price_observations_main_basket_by_year": {
+    "2025": 1000,
+    "2026": 980
+  },
+  "official_price_observations_v2_12_item_basket": 2380,
+  "main_basket_items": [
+    "household_soap_200g",
+    "shampoo_200ml",
+    "toothpaste_75ml",
+    "baby_soap_100g",
+    "wallpaper_10m",
+    "vermicelli_1kg",
+    "noodles_1kg",
+    "rice_1kg",
+    "buckwheat_1kg",
+    "black_tea_1kg"
+  ],
+  "items_all": 33,
+  "items_main_basket": 10,
+  "category_shares": {
+    "Groceries": 0.50425,
+    "Personal care": 0.295,
+    "Home improvement": 0.10125,
+    "Household chemicals": 0.0995
+  },
+  "max_weight_kg": 22.6,
+  "max_liquid_l": 2.4,
+  "h1": {
+    "n_2025": 96,
+    "n_2026": 93,
+    "mean_2025": 9.89664,
+    "mean_2026": 3.07091,
+    "diff_pp": -6.82572,
+    "ci": [
+      -9.1297,
+      -4.52174
+    ],
+    "t": -5.84439,
+    "df": 186.896,
+    "p": 2.22468e-08,
+    "hedges_g": -0.846813,
+    "diff_kzt": -846.239,
+    "mannwhitney_p": 1.2867e-08,
+    "category_standardised_diff_pp": -6.65658,
+    "decision": "H0 rejected"
+  },
+  "matched": {
+    "n": 2000,
+    "mean_change_kzt": -204.378,
+    "ci": [
+      -213.203,
+      -195.554
+    ],
+    "mean_change_pp": -8.02185,
+    "median_change_kzt": -177.698,
+    "t": -45.4192,
+    "p": 4.3192e-310,
+    "p_display": "4.32e-310",
+    "dz": -1.0156,
+    "wilcoxon_p": 0.0,
+    "wilcoxon_p_display": "< 1e-300 (floating-point underflow)",
+    "tariff_effect_kzt": 149.707,
+    "commission_effect_kzt": 0.0,
+    "vat_effect_kzt": 54.6709,
+    "combined_effect_kzt": 204.378,
+    "loss_share_2025_rules": 0.2035,
+    "loss_share_2026_rules": 0.41,
+    "decision": "H0 rejected",
+    "by_band_pp": {
+      "<1k": -11.23,
+      "1-3k": -11.27,
+      "3-4k": -7.15,
+      "4-5k": -5.45,
+      "5-6k": -0.84,
+      "6-10k": -0.71,
+      "10-15k": -5.69,
+      "15-20k": -1.75,
+      "20-50k": -1.11,
+      "50k+": -0.73
+    },
+    "by_band_kzt": {
+      "<1k": -59.07,
+      "1-3k": -179.08,
+      "3-4k": -242.33,
+      "4-5k": -245.96,
+      "5-6k": -46.08,
+      "6-10k": -53.58,
+      "10-15k": -689.02,
+      "15-20k": -300.24,
+      "20-50k": -357.83,
+      "50k+": -692.34
+    }
+  },
+  "h2": {
+    "n_low": 85,
+    "n_high": 85,
+    "rate_low": 0.164706,
+    "rate_high": 0.388235,
+    "diff_pp": 22.3529,
+    "chi2": 10.6158,
+    "dof": 1,
+    "p": 0.00112125,
+    "cramers_v": 0.249892,
+    "odds_ratio": 3.21841,
+    "fisher": false,
+    "decision": "H0 rejected",
+    "cmh_stratified_chi2": 4.33039,
+    "cmh_stratified_p": 0.0374377,
+    "cmh_common_or": 2.47182,
+    "cmh_matches_statsmodels": true,
+    "p2025_rate_low": 0.0340909,
+    "p2025_rate_high": 0.47619
+  },
+  "dead_zones_2026_city": {
+    "5000": [
+      5000,
+      5662,
+      5663,
+      579.13
+    ],
+    "10000": [
+      10000,
+      10530,
+      10531,
+      463.13
+    ]
+  },
+  "dead_zones_2026_nationwide": {
+    "5000": [
+      5000,
+      5795,
+      5796,
+      695.13
+    ],
+    "10000": [
+      10000,
+      10662,
+      10663,
+      579.13
+    ]
+  },
+  "dead_zones_2025_city": {
+    "5000": [
+      5000,
+      5890,
+      5891,
+      782.13
+    ],
+    "15000": [
+      15001,
+      15127,
+      15128,
+      111.12
+    ]
+  },
+  "share_orders_in_dead_zone_2026_own_weight": 0.038,
+  "sensitivity_matched_pp_range": [
+    -11.4646,
+    -5.2837
+  ],
+  "sensitivity_matched_kzt_range": [
+    -359.18,
+    -138.186
+  ],
+  "sensitivity_loss_share_2026_range": [
+    0.1885,
+    0.7315
+  ],
+  "sensitivity_h1_rejected": "25 of 25",
+  "sensitivity_h2_rejected": "24 of 25",
+  "evidence_type": {
+    "tariff_fee_steps_and_dead_zones": "deterministic (official contract tariffs and stated commission/VAT)",
+    "matched_change_h1_h2_loss_shares_order_share_in_dead_zone": "simulated estimate (seed 42; conditional on assumptions)",
+    "official_prices_tariffs_vat_rates_eligibility_lists": "real documentary evidence (official sources)",
+    "real_seller_margins": "not observed: no public data"
+  }
+}

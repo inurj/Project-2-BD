@@ -1,0 +1,6 @@
+product_category,window,n,loss_share,mean_proc_ratio
+Groceries,"4,000-4,999",50,0.28,0.762
+Groceries,"5,000-5,999",66,0.5,0.743
+Household chemicals,"4,000-4,999",1,0.0,0.6
+Personal care,"4,000-4,999",34,0.0,0.613
+Personal care,"5,000-5,999",19,0.0,0.585

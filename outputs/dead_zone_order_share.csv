@@ -1,0 +1,7 @@
+measure,value
+P2026 orders priced inside a pricing dead zone (own weight),0.038
+"  of which at 5,000 KZT",0.0305
+"  of which at 10,000 KZT",0.0075
+"Mean reduction in net proceeds of dead-zone orders vs threshold - 1, KZT",320.69591842105257
+Loss-making share of dead-zone orders,0.3815789473684211
+Loss-making share of all P2026 orders,0.41

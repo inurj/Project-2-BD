@@ -1,0 +1,26 @@
+test,passed
+2026 999 / 1000 / 1001,True
+2026 2999 / 3000,True
+2026 4999 / 5000 / 5001 city,True
+2026 5000 nationwide,True
+2026 9999 / 10000 / 10001 nationwide,True
+2026 weight 5 / 5.01 / 15 / 30.5 kg city,True
+2026 weight 100 / 100.1 kg nationwide,True
+"2026 heavy order under 10,000 ignores weight",True
+2025 4999 / 5000 / 5001,True
+2025 15000 / 15001 nationwide,True
+2025 weight 50 / 51 kg city,True
+upper-inclusive reading moves 5000 down,True
+"rejects (-5, 1, 'city', 2026)",True
+"rejects (5000, 0, 'city', 2026)",True
+"rejects (5000, 1, 'air', 2026)",True
+"rejects (5000, 1, 'city', 2024)",True
+"rejects (nan, 1, 'city', 2026)",True
+"margin arithmetic (hand check 1,310.60)",True
+"commission incl. VAT = 1,264.40",True
+VAT payer: delivery excl. VAT,True
+"VAT payer: commission on full order value = 1,264.40",True
+"VAT payer: margin = 10,000 - 1,264.40 - 1,099.14",True
+reading B: 2026 commission incl. VAT = 12.5%,True
+reading C: 2025 commission incl. VAT = 12.5%,True
+reading C: 2026 unchanged from A,True

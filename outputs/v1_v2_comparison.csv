@@ -1,0 +1,18 @@
+metric,version_1,version_2,reason
+Products in dataset,"33 (incl. cement, dry mixes, alcohol, spray)","10 eligible, comparable products",cement and dry mixes are on Kaspi's restricted list; alcohol and spray restricted; others not comparable
+Category mix,20% each of 5 categories,illustrative: each product equally likely,no public data on Kaspi's mix; alternatives tested in section 16
+"H1 diff, pp",-18.92,-6.83,"heavy building materials paid weight fees from 10,000 KZT in 2026; they are no longer in the data"
+H1 Welch p,6.51924e-09,2.22468e-08,"follows from the smaller, eligible-only gap"
+H1 n (2025/2026),109/129,96/93,different product mix
+"Matched change, KZT",-396.48,-204.38,"lighter, cheaper orders; no 50 kg bags"
+"Matched change, pp",-9.38,-8.02,same reason
+"Tariff effect, KZT",340.11,149.71,same reason
+"VAT effect, KZT",56.37,54.67,smaller fees on lighter orders
+"Loss share, 2025 rules",0.244,0.203,different mix and costs
+"Loss share, 2026 rules",0.441,0.41,different mix and costs
+H2 loss share 4-5k / 5-6k,11.7% / 55.7%,16.5% / 38.8%,"different products near 5,000 KZT"
+H2 chi2 (p),49.82 (1.69e-12),10.62 (0.00112),same
+Wilcoxon p (matched),printed as 0.0,"< 0.001 (exact value below 1e-300, floating-point underflow)",display fix
+"Dead zone 5,000, city","5,000-5,663 (end mislabelled)","5,000-5,662 (recovers at 5,663)",interval now ends one tenge before the recovery price
+Share of orders in dead zone,5.1% (1 kg assumed),3.8% (own weight),uses each order's weight
+VAT-payer commission base,order value / (1 + VAT) (incorrect),full order value (S23),Kaspi: commissions are the same for all partners

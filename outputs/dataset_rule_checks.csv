@@ -1,0 +1,11 @@
+rule,passed
+"rows >= 1,000",True
+columns >= 10,True
+numeric columns >= 3,True
+categorical columns >= 2,True
+date column present,True
+target column linked to H0 present,True
+no duplicate rows,True
+no missing values in analysis columns,True
+"every order eligible for Kaspi Delivery (main basket, <= 250 kg, <= 5 L)",True
+no personal data (no names/phones/IIN/addresses),True

@@ -1,0 +1,4 @@
+,own implementation,statsmodels 'StratifiedTable',abs. difference
+CMH chi-square (continuity-corrected),4.330387022249424,4.330387022249426,2.6645352591003757e-15
+p-value,0.03743773241530927,0.037437732415309344,7.632783294297951e-17
+Mantel-Haenszel common odds ratio,2.4718231221618403,2.4718231221618403,0.0
