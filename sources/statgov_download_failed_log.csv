@@ -1,0 +1,3 @@
+attempt_date,environment,months,result,detail
+2026-12-12,"analysis container (sandbox), 8 local notebook runs",all 10,failed: ProxyError,Network policy of the container blocks stat.gov.kz. Per-file rows of every run: outputs/statgov_refresh_attempts.csv.
+2026-12-12,"Google Colab, fresh runtime (notebook version 2.1)",all 10,failed (10 of 10),"Verbatim output: ""This run's refresh attempts: {'failed': 10}"". The download cell ran 245 s, consistent with the notebook's 240 s download budget; the per-file reasons were in the discarded runtime and are not recoverable. The embedded SHA-256-verified extract was used; results unchanged."
