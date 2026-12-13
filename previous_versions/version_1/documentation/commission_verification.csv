@@ -1,0 +1,13 @@
+item_key,model_category,basket_v2_1,kaspi_row_found_in_S05 (category > subcategory > leaf),S05_page_approx,rate_excl_vat_S05,rate_incl_vat_S05,rate_used_in_model_excl_vat,match,note
+vermicelli_1kg,Groceries,main,"Продукты питания > Крупы, хлопья, макароны > Макаронные изделия",22-23,6.4%,7.3%,6.4%,yes,
+noodles_1kg,Groceries,main,"Продукты питания > Крупы, хлопья, макароны > Макаронные изделия (also 'Лапша и пюре быстрого приготовления', 6.4%)",22-23,6.4%,7.3%,6.4%,yes,
+rice_1kg,Groceries,main,"Продукты питания > Крупы, хлопья, макароны > Крупы и бобовые",23,6.4%,7.3%,6.4%,yes,
+buckwheat_1kg,Groceries,main,"Продукты питания > Крупы, хлопья, макароны > Крупы и бобовые",23,6.4%,7.3%,6.4%,yes,
+black_tea_1kg,Groceries,main,"Продукты питания > Чай, кофе, какао > Чай",22,6.4%,7.3%,6.4%,yes,
+shampoo_200ml,Personal care,main,Красота и здоровье > Уход за волосами > Шампуни для волос,17,10.9%,12.5%,10.9%,yes,
+toothpaste_75ml,Personal care,main,"Красота и здоровье > Уход за полостью рта > Зубные пасты, гели, порошки",16,10.9%,12.5%,10.9%,yes,
+baby_soap_100g,Personal care,main,Товары для дома и дачи > Хозяйственные товары > Бытовая химия > Туалетное и жидкое мыло,41,10.9%,12.5%,10.9%,yes,"Kaspi files toilet soap under household goods; the model groups it with personal care. Same rate, so no effect on any result"
+household_soap_200g,Household chemicals,main,Товары для дома и дачи > Хозяйственные товары > Бытовая химия (all rows of this subcategory),40-41,10.9%,12.5%,10.9%,yes,No separate 'household soap' leaf was located; every Бытовая химия row viewed carries 10.9%
+wallpaper_10m,Home improvement,main,"Строительство, ремонт > Отделочные материалы > Отделочные материалы для стен (e.g. 'Самоклеящиеся обои и пленки')",32,10.9%,12.5%,10.9%,yes,"A leaf named exactly 'Обои' was not located in the page check; every 'Строительство, ремонт' row viewed (pp. 30-38) carries 10.9%"
+paint_1kg,Home improvement,sensitivity (v2.1),"Строительство, ремонт > Лакокрасочные материалы (e.g. 'Декоративные краски', 'Колеровочные средства')",33,10.9%,12.5%,10.9%,yes,Rate matches; moved out of the main basket because building paints are Express-only (S25)
+sunflower_oil_1l,Groceries,sensitivity (v2.1),"Продукты питания > Масла, соусы > Растительные масла",21,6.4%,7.3%,6.4%,yes,Rate matches; moved out of the main basket because vegetable oils are limited to 0.5 L per item (S26)

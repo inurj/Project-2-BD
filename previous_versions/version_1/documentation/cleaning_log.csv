@@ -1,0 +1,28 @@
+stage,issue_type,affected_column,rows_affected,example_before,cleaning_action,justification,remaining_rows
+prices,raw extract loaded,all,431,,none,"official tables 1-2, 10 monthly files",431
+prices,item not in harmonised basket,item_name_raw,102,"Citramon P, 10 tablets; Cough syrup Bronchicum-S, 100ml; Detrimax Vitamin D3 50 ",rows dropped,item exists in one year only or is not sold on a marketplace (e.g. diesel),329
+prices,same item under different names/typos,item_name_raw,180,Paircetamol / No-shpa / Aciclovir,mapped to one item_key,names differ between 2025 and 2026 files,329
+prices,item present in one year only,item_key,0,,rows dropped,keep identical basket in both periods,329
+prices,thousands separator stored as text,price_raw,1786,1 175,"spaces removed, converted to float",2026 files store numbers as text with spaces,6580
+prices,missing observation ('...' or blank),price_raw,10,...,set to NaN and excluded,stat.gov.kz convention: no observation in that city/month; not imputed,6570
+prices,unit changed between years,price_kzt,100,Washing powder 500 g (2025),price x2 -> 1 kg pack,2026 file prices 1 kg; same SKU needed in both years,6570
+prices,non-positive price,unit_price_ref_kzt,0,,none found,range rule: price > 0,6570
+prices,duplicate item-city-month,key,0,,none found,one price per key,6570
+prices,item not eligible for Kaspi Delivery or not comparable,item_key,4590,"aqualor_125ml, cement_50kg, dry_mix_25kg","flagged (basket = sensitivity/excluded); kept in the price table, not used in the main dataset",documentation/product_eligibility.csv,1980
+orders,raw modelled orders loaded,all,4000,,none,generated with seed 42,4000
+orders,exact duplicate rows,all,0,,none found,one row per order,4000
+orders,duplicate order_id,order_id,0,,none found,primary key must be unique,4000
+orders,date stored as text,order_date,4000,2025-03-27,converted to datetime64,dates must be dates,4000
+orders,text categories,"period, seller_city, product_item, product_category, delivery_type",4000,,converted to category dtype; spelling checked against fixed lists,consistent categories,4000
+orders,date outside analysis windows,order_date,0,,none found,P2025/P2026 = 3 Feb-30 Jun,4000
+orders,value outside allowed range,order_value_kzt,0,,none found,allowed range 1-5000000.0,4000
+orders,value outside allowed range,chargeable_weight_kg,0,,none found,allowed range 0.01-250,4000
+orders,value outside allowed range,procurement_cost_ratio,0,,none found,allowed range 0-1,4000
+orders,value outside allowed range,quantity,0,,none found,allowed range 1-25,4000
+orders,value outside allowed range,unit_price_ref_kzt,0,,none found,allowed range 1-1000000.0,4000
+orders,order not eligible for Kaspi Delivery,"product_item, chargeable_weight_kg, liquid_volume_l",0,,none found,"restricted, Express-only and restricted-volume products (S20, S25, S26); 250 kg and 5 L limits",4000
+orders,financial identity check,contribution_margin_kzt,0,,recalculated from components,CM = value - procurement - packaging - commission - delivery,4000
+orders,tariff recomputation check,delivery_tariff_ex_vat_kzt,0,,compared with tariff engine,every tariff must match the contract table,4000
+orders,statistical outlier (1.5 x IQR),order_value_kzt,616,"max 245,160","flagged, kept",valid orders (e.g. many wallpaper rolls or grocery packs); removing them would bias weight-step results,4000
+orders,statistical outlier (1.5 x IQR),chargeable_weight_kg,413,max 23,"flagged, kept",valid orders (e.g. many wallpaper rolls or grocery packs); removing them would bias weight-step results,4000
+orders,statistical outlier (1.5 x IQR),contribution_margin_pct,99,max 45,"flagged, kept",valid orders (e.g. many wallpaper rolls or grocery packs); removing them would bias weight-step results,4000
