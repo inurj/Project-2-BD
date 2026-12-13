@@ -1,7 +1,0 @@
-# AI assistance disclosure
-
-Claude (Anthropic) and ChatGPT (OpenAI) provided substantial assistance throughout this project. They searched public sources, retrieved and checked source files, developed the research design, constructed the simulated dataset, wrote and ran the analytical code, performed statistical tests, produced charts, drafted and edited the English documentation (including revisions of passages flagged in an AI-writing report), and carried out technical audits and corrections. The source checks, calculations and written analysis were performed by AI assistants, not independently by the named student. No external humanizer service was used.
-
-The named student’s individual contribution has not been independently verified. The assignment requires individual work and a student-built dataset; the brief does not explicitly specify permitted AI assistance. Before submission, the student should confirm the permitted scope of assistance with the instructor and ensure that this disclosure accurately reflects all assistance actually received.
-
-The order-level data are simulated using documented public inputs, assumptions and fixed seed 42; they are not actual Kaspi transactions. The original research plan, dated post-hoc amendments, previous results and verification records document the analytical changes. The final editorial and presentation corrections did not change the underlying dataset or statistical findings. No private merchant data, credentials or restricted course materials are included.
